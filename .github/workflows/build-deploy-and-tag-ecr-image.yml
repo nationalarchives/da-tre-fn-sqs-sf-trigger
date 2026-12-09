@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
 jobs:
   ecr-build:
-    uses: nationalarchives/da-tre-github-actions/.github/workflows/docker-build-and-ecr-deploy-using-code-artifact.yml@0.0.45
+    uses: nationalarchives/da-tre-github-actions/.github/workflows/docker-build-and-ecr-deploy-with-wiz-scan.yml@a8f96dbf1d68407846f02613e32552e44365681c # 0.0.95
     with:
       docker_image_name: 'tre-sqs-sf-trigger'
       build_dir: 'tre-sqs-sf-trigger'
